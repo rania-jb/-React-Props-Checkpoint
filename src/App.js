@@ -1,25 +1,18 @@
-import logo from './logo.svg';
 import './App.css';
+import PlayersList from './components/PlayersList'; // Importer le composant PlayersList
 
+// Composant principal de l'application
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      {/* Titre principal de l'application */}
+      <h1 style={{ textAlign: "center", marginTop: "20px", color: "blue" }}>
+        FIFA Players Cards
+      </h1>
+      {/* Composant pour afficher la liste des joueurs */}
+      <PlayersList />
     </div>
   );
 }
 
-export default App;
+export default App; // Exporter le composant App
